@@ -18,14 +18,17 @@ NOTE: This article was taken from the Microsoft Style Guide https://docs.microso
 |**Attributes**
 |Bold. Capitalization varies.
 |**IfOutputPrecision**
+
 |**Classes (predefined)**
 |Bold. Capitalization varies.
 |**ios** +
 **filebuf** +
 **BitArray**
+
 |**Classes (user-defined)**
 |Bold. Capitalization varies.
 |**BlueTimerControl**
+
 |**Code samples, including keywords and variables within text and as separate paragraphs, and user-defined program elements within text**
 |Monospace.
 |`#include <iostream.h>`  +
