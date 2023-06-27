@@ -87,7 +87,7 @@ SESSIONNAME
 
 |*Error messages*
 |Sentence-style capitalization. Enclose in quotation marks when referencing error messages in text.
-|An error occurred during report processing.    +
+|An error occurred during report processing. +
 If you see the error message, "Placeholder text in a content control contains items that aren't valid," remove floating objects, revision marks, or content controls from placeholder text, and try again.
 
 |*Event names*
