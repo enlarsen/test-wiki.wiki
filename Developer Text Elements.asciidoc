@@ -10,7 +10,9 @@ in content for developers.
 |**IfOutputPrecision**
 |**Classes (predefined)**
 |Bold. Capitalization varies.
-|**ios**<br />**filebuf**<br />**BitArray**
+|**ios** +
+**filebuf** +
+**BitArray**
 |**Classes (user-defined)**
 |Bold. Capitalization varies.
 |**BlueTimerControl**
