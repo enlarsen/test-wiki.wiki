@@ -1,16 +1,6 @@
-= Formatting developer text elements - Microsoft Style Guide
-pallep
-
-# Formatting developer text elements
-
-Consistent
-text formatting helps readers locate and interpret information.
+Consistent text formatting helps readers locate and interpret information.
 Follow these formatting conventions for text elements commonly used
 in content for developers. 
-
-For information about referring to UI elements, see [Formatting text in instructions](~/procedures-instructions/formatting-text-in-instructions.md). 
-
-**See also**<br />[Capitalization](~/capitalization.md)<br />[Formatting common text elements](~/text-formatting/formatting-common-text-elements.md)<br />[Procedures and instructions](~/procedures-instructions/index.md)
 
 [options="header"]
 |===
