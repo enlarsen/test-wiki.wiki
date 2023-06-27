@@ -1,11 +1,5 @@
----
-title: Formatting developer text elements - Microsoft Style Guide
-author: pallep
-ms.author: pallep
-ms.date: 08/8/2019
-ms.topic: article
-ms.prod: non-product-specific
----
+= Formatting developer text elements - Microsoft Style Guide
+pallep
 
 # Formatting developer text elements
 
