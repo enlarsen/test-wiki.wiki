@@ -1,6 +1,16 @@
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
 Consistent text formatting helps readers locate and interpret information.
 Follow these formatting conventions for text elements commonly used
 in content for developers. 
+
+NOTE: This article was taken from the Microsoft Style Guide https://docs.microsoft.com/en-us/style-guide/developer-content/formatting-developer-text-elements[Developer Text Elements] and converted to ASCIIDoctor format.
 
 [options="header"]
 |===
