@@ -14,179 +14,179 @@ NOTE: This article was taken from the Microsoft Style Guide https://docs.microso
 
 [options="header"]
 |===
-|**Element** |**Convention** |**Example**
+|*Element* |*Convention* |*Example*
 
-|**Attributes**
+|*Attributes*
 |Bold. Capitalization varies.
-|**IfOutputPrecision**
+|*IfOutputPrecision*
 
-|**Classes (predefined)**
+|*Classes (predefined)*
 |Bold. Capitalization varies.
-|**ios** +
-**filebuf** +
-**BitArray**
+|*ios* +
+*filebuf* +
+*BitArray*
 
-|**Classes (user-defined)**
+|*Classes (user-defined)*
 |Bold. Capitalization varies.
-|**BlueTimerControl**
+|*BlueTimerControl*
 
-|**Code samples, including keywords and variables within text and as separate paragraphs, and user-defined program elements within text**
+|*Code samples, including keywords and variables within text and as separate paragraphs, and user-defined program elements within text*
 |Monospace.
 |`#include <iostream.h>`  +
  `void main ()`
 
-|**Command-line commands**
+|*Command-line commands*
 |Bold. All lowercase.
-|**copy**
+|*copy*
 
-|**Command-line options (also known as switches or flags)**
+|*Command-line options (also known as switches or flags)*
 |Bold. Capitalize the way the option must be typed.
-|**/a** +
-**/Aw**
+|*/a* +
+*/Aw*
 
-|**Constants**
+|*Constants*
 |Usually bold. Capitalization varies.
-|**INT_MAX** +
-**bDenyWrite** +
-**CS_DBLCLKS**
+|*INT_MAX* +
+*bDenyWrite* +
+*CS_DBLCLKS*
 
-|**Control classes**
+|*Control classes*
 |Often bold. All uppercase.
-|**EDIT** control class
+|*EDIT* control class
 
-|**Data formats**
+|*Data formats*
 |Often bold. All uppercase.
-|**CF_DIB** format
+|*CF_DIB* format
 
-|**Data structures and their members (predefined)**
+|*Data structures and their members (predefined)*
 |Bold. Capitalization varies.
-|**BITMAP** +
-**bmBits** +
-**CREATESTRUCT** +
-**hInstance**
+|*BITMAP* +
+*bmBits* +
+*CREATESTRUCT* +
+*hInstance*
 
-|**Data types**
+|*Data types*
 |Bold. Capitalization follows that of the API.
-|**DWORD** +
-**float** +
-**HANDLE**
+|*DWORD* +
+*float* +
+*HANDLE*
 
-|**Database names**
+|*Database names*
 |Bold. The capitalization of database names varies.
-|**Contoso** database
+|*Contoso* database
 
-|**Directives**
+|*Directives*
 |Bold.
-|**#include** +
-**#define**
+|*#include* +
+*#define*
 
-|**Environment variables**
+|*Environment variables*
 |Often all uppercase.
 |INCLUDE +
 SESSIONNAME
 
-|**Error messages**
+|*Error messages*
 |Sentence-style capitalization. Enclose in quotation marks when referencing error messages in text.
 |An error occurred during report processing.    +
 If you see the error message, "Placeholder text in a content control contains items that aren't valid," remove floating objects, revision marks, or content controls from placeholder text, and try again.
 
-|**Event names**
+|*Event names*
 |Bold. Treatment of event names varies.
-|In the **OnClick** event procedure ....
+|In the *OnClick* event procedure ....
 
-|**Fields (members of a class or structure)**
+|*Fields (members of a class or structure)*
 |Bold. Treatment of field names varies.
-|**IfHeight** +
-**biPlanes**
+|*IfHeight* +
+*biPlanes*
 
-|**File attributes**
+|*File attributes*
 |All lowercase.
-|The **attrib** command displays, sets, or removes the read-only, archive, system, and hidden attributes assigned to files or directories.
+|The *attrib* command displays, sets, or removes the read-only, archive, system, and hidden attributes assigned to files or directories.
 
-|**File name extensions**
+|*File name extensions*
 |All lowercase.
 |.mdb +
 .doc
 
-|**File names (user-defined examples)**
+|*File names (user-defined examples)*
 |Title-style capitalization. It's OK to use internal capital letters in file names for readability.
 |My Taxes for 2016 +
 MyTaxesFor2016
 
-|**Folder and directory names (user-defined examples)**
+|*Folder and directory names (user-defined examples)*
 |Sentence-style capitalization. It's OK to use internal capital letters in folder and directory names for readability.
 |Vacation and sick pay +
 MyFiles\Accounting\Payroll\VacPay
 
-|**Functions (predefined)**
+|*Functions (predefined)*
 |Usually bold. Capitalization varies.
-|**CompactDatabase** +
-**CWnd::CreateEx** +
-**FadePic**
+|*CompactDatabase* +
+*CWnd::CreateEx* +
+*FadePic*
 
-|**Handles**
+|*Handles*
 |All uppercase.
 |HWND
 
-|**Keywords (language and operating system)**
+|*Keywords (language and operating system)*
 |Bold. Capitalization follows the application programming interface.
-|**main** +
-**True** +
-**void**
+|*main* +
+*True* +
+*void*
 
-|**Logical operators**
+|*Logical operators*
 |Bold. All uppercase.
-|**AND** +
-**XOR**
+|*AND* +
+*XOR*
 
-|**Macros**
+|*Macros*
 |Usually all uppercase. Bold if predefined. Might be monospace if user defined.
-|**LOWORD** +
+|*LOWORD* +
 `MASKROP`
 
-|**Markup language elements (tags)**
+|*Markup language elements (tags)*
 |Bold. Capitalization varies.
-|**<img>** +
-**<input type=text>** +
-**<!DOCTYPE html>**
+|*<img>* +
+*<input type=text>* +
+*<!DOCTYPE html>*
 
-|**Mathematical constants and variables**
+|*Mathematical constants and variables*
 |Italic.
-|*a2 + b2 = c2*
+|_a2 + b2 = c2_
 
-|**Members**
+|*Members*
 |Bold. Capitalization varies.
-|**ulNumCharsAllowed**
+|*ulNumCharsAllowed*
 
-|**Methods**
+|*Methods*
 |Bold. Capitalization varies.
-|**OpenForm** +
-**GetPrevious**
+|*OpenForm* +
+*GetPrevious*
 
-|**New terms**
+|*New terms*
 |Italicize the first mention of a new term if you're going to define it immediately in text.
-|Microsoft Exchange consists of both *server* and *client* components.
+|Microsoft Exchange consists of both _server_ and _client_ components.
 
-|**Operators**
+|*Operators*
 |Bold.
-|**+, -** +
-**sizeof**
+|*+, -* +
+*sizeof*
 
-|**Parameters**
+|*Parameters*
 |Italic. Capitalization varies.
-|*Hdc* +
-*grfFlagClientBinding*
+|_Hdc_ +
+_grfFlagClientBinding_
 
-|**Placeholders (in syntax and in user input)**
+|*Placeholders (in syntax and in user input)*
 |Italic.
-|/v: *version* +
-Enter *password*.
+|/v: _version_ +
+Enter _password_.
 
-|**Ports**
+|*Ports*
 |All uppercase.
 |LPT1
 
-|**Products, services, apps, and trademarks**
+|*Products, services, apps, and trademarks*
 |Usually title-style capitalization.
 |Microsoft Arc Touch Mouse +
 Microsoft Word +
@@ -196,40 +196,40 @@ Network Connections +
 Makefile +
 RC program
 
-|**Properties**
+|*Properties*
 |Usually bold. Capitalization varies.
-|**M_bClipped** +
-**AbsolutePosition** +
-**Message ID**
+|*M_bClipped* +
+*AbsolutePosition* +
+*Message ID*
 
-|**Registers**
+|*Registers*
 |All uppercase. Treatment varies.
 |DS
 
-|**Registry settings**
+|*Registry settings*
 |Subtrees (first-level items) all uppercase. Separated by underscores. Usually bold. +
 Registry keys (second-level items) follow the capitalization of the UI. +
 Registry subkeys (below the second level) follow the capitalization of the Regedit UI.
-|**HKEY_CLASSES_ROOT** +
-**HKEY_LOCAL_MACHINE** +
-**SOFTWARE** +
-**ApplicationIdentifier** +
-**Microsoft**
+|*HKEY_CLASSES_ROOT* +
+*HKEY_LOCAL_MACHINE* +
+*SOFTWARE* +
+*ApplicationIdentifier* +
+*Microsoft*
 
-|**Statements**
+|*Statements*
 |Bold. Capitalization varies.
-|**IMPORTS** +
-**LIBRARY**
+|*IMPORTS* +
+*LIBRARY*
 
-|**Structures**
+|*Structures*
 |Usually bold. Capitalization varies.
-|**ACCESSTIMEOUT**
+|*ACCESSTIMEOUT*
 
-|**Switches**
+|*Switches*
 |Bold. Usually lowercase.
-|**build: commands**
+|*build: commands*
 
-|**UI text or strings**
+|*UI text or strings*
 |Sentence-style capitalization.
 |Import from file +
 Create a new resource +
@@ -237,29 +237,29 @@ See all your resources +
 Manually trigger a flow +
 Report a bug
 
-|**URLs**
+|*URLs*
 |All lowercase for complete URLs. If necessary, line-break long URLs before a slash. Don't hyphenate.
 |www.microsoft.com +
 msdn.microsoft.com/downloads
 
-|**User input**
+|*User input*
 |Usually lowercase, unless case sensitive. Bold or italic, depending on the element. If the user input string contains placeholder text, use italic for that text.
-|Enter **hello world** +
-Enter **-p** *password*
+|Enter *hello world* +
+Enter *-p* _password_
 
-|**Values**
+|*Values*
 |All uppercase.
 |DIB_PAL_COLORS
 
-|**Variables**
+|*Variables*
 |Treatment varies.
 |bEmpty +
-**m_nParams** +
-*file_name*
+*m_nParams* +
+_file_name_
 
-|**XML schema elements**
+|*XML schema elements*
 |Bold. Capitalization varies.
-|**ElementType** element +
-**xml:space** attribute
+|*ElementType* element +
+*xml:space* attribute
 |===
 
